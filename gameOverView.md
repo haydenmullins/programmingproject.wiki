@@ -1,2 +1,2 @@
 My game will be the best
-about jumping over randomly sized obstacles that come across the screen
+about doding randomly generated objects on the screen for as long as possible
